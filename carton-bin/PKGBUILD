@@ -2,7 +2,7 @@
 
 _pkgname=carton
 pkgname="${_pkgname}-bin"
-pkgver=0.6.2 # renovate: datasource=github-releases depName=821869798/carton
+pkgver=0.7.0 # renovate: datasource=github-releases depName=821869798/carton
 pkgrel=1
 pkgdesc="Cross-platform proxy client powered by sing-box"
 arch=('x86_64' 'aarch64')
