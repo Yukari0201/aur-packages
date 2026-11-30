@@ -2,7 +2,7 @@
 
 _pkgname=carton
 pkgname="${_pkgname}-bin"
-pkgver=0.6.2 # renovate: datasource=github-releases depName=821869798/carton
+pkgver=0.7.0 # renovate: datasource=github-releases depName=821869798/carton
 pkgrel=1
 pkgdesc="Cross-platform proxy client powered by sing-box"
 arch=('x86_64' 'aarch64')
@@ -46,10 +46,10 @@ source_x86_64=("${_pkgname}-${pkgver}-linux-x64-package.tar.gz::${url}/releases/
 source_aarch64=("${_pkgname}-${pkgver}-linux-arm64-package.tar.gz::${url}/releases/download/v${pkgver}/${_pkgname}-${pkgver}-linux-arm64-package.tar.gz")
 
 sha256sums=('eec9564d657e5945f2d1f73acf0aa4c5d79a2362136cfd81ff881abd6d4e43f5'
-            'ddcf47960f17c5652904b24ad99a4a92af03dab850b8f29e50401d2a4a038138'
+            '925906ea8eb96d05a445ecc65027143616678aaa02c671ca49eeae43c089ec8d'
             'd0f7cd798fd03274d6742245e320bbd2133dfdb7161c4470df4ea862b4fa57dd')
-sha256sums_x86_64=('3b8526c79c5dc863afe5bf0410d602e1f04de09ec040bcce4d695d57a91c11ce')
-sha256sums_aarch64=('970d5d259f17eb5ef0be7d4e8d2f4c29a3e01c9cd999895e8ad60c952f06451a')
+sha256sums_x86_64=('43625ca7d2ada1a710bf53eddc521eb24ecbfa294644bd71f0b7307dbdb6efd9')
+sha256sums_aarch64=('9f96e774b04b40eb3b292ecacfb18ad4a502ead717a84dfdf75ba51541522d60')
 
 package() {
     local _appdir="${pkgdir}/usr/lib/${_pkgname}"
